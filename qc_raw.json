@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 98,
+  "b_avg": 121,
+  "b_min": 106,
+  "s_avg": 706,
+  "s_min": 442,
+  "title": "Riddle 062 Father40",
+  "repo": "MotivationFactory",
+  "file": "riddle_062_father40.mp4"
+ },
+ {
   "dur": 81,
   "b_avg": 161,
   "b_min": 158,
@@ -230,14 +240,14 @@
   "file": "riddle_055_bookworm.mp4"
  },
  {
-  "dur": 94,
-  "b_avg": 81,
-  "b_min": 48,
-  "s_avg": 773,
-  "s_min": 478,
-  "title": "Riddle 054 Bread8",
-  "repo": "MotivationFactory",
-  "file": "riddle_054_bread8.mp4"
+  "dur": 35,
+  "b_avg": 106,
+  "b_min": 95,
+  "s_avg": 150,
+  "s_min": 40,
+  "title": "Paper-Tornado-On-The-Highway",
+  "repo": "FacelessFactory",
+  "file": "paper-tornado-on-the-highway.mp4"
  },
  {
   "dur": 37,
@@ -308,15 +318,5 @@
   "title": "Paper-Stranded-In-The-Desert",
   "repo": "FacelessFactory",
   "file": "paper-stranded-in-the-desert.mp4"
- },
- {
-  "dur": 38,
-  "b_avg": 170,
-  "b_min": 163,
-  "s_avg": 164,
-  "s_min": 49,
-  "title": "Paper-Buried-By-Avalanche",
-  "repo": "FacelessFactory",
-  "file": "paper-buried-by-avalanche.mp4"
  }
 ]
