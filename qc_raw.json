@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 90,
+  "b_avg": 59,
+  "b_min": 56,
+  "s_avg": 652,
+  "s_min": 443,
+  "title": "Riddle 063 Bricks2",
+  "repo": "MotivationFactory",
+  "file": "riddle_063_bricks2.mp4"
+ },
+ {
   "dur": 98,
   "b_avg": 121,
   "b_min": 106,
@@ -228,16 +238,6 @@
   "title": "Riddle 056 Cube27",
   "repo": "MotivationFactory",
   "file": "riddle_056_cube27.mp4"
- },
- {
-  "dur": 91,
-  "b_avg": 109,
-  "b_min": 68,
-  "s_avg": 806,
-  "s_min": 312,
-  "title": "Riddle 055 Bookworm",
-  "repo": "MotivationFactory",
-  "file": "riddle_055_bookworm.mp4"
  },
  {
   "dur": 35,

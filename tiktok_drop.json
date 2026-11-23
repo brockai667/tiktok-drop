@@ -357,6 +357,24 @@
     ],
     "videos": [
       {
+        "title": "Riddle 063 Bricks2",
+        "file": "riddle_063_bricks2.mp4",
+        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_063_bricks2.mp4",
+        "size_mb": 20.0,
+        "desc": "",
+        "hashtags": [
+          "#riddle",
+          "#brainteaser",
+          "#puzzle",
+          "#logicpuzzle",
+          "#brainheist",
+          "#quiz"
+        ],
+        "created": "2026-11-23",
+        "created_at": "2026-11-23T00:32:00Z",
+        "caption": "\"A brick weighs 1 kg plus half a brick.\" Name its exact weight in one answer and $1,000,000 in diamonds is yours. Can you solve it before the reveal? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
+      },
+      {
         "title": "Riddle 062 Father40",
         "file": "riddle_062_father40.mp4",
         "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_062_father40.mp4",
@@ -481,24 +499,6 @@
         "created": "2026-11-15",
         "created_at": "2026-11-15T23:37:43Z",
         "caption": "A $2,000,000 treasure chest is yours if you can count how many of 27 cubes have NO gold paint. One answer, no second chances. #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
-      },
-      {
-        "title": "Riddle 055 Bookworm",
-        "file": "riddle_055_bookworm.mp4",
-        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_055_bookworm.mp4",
-        "size_mb": 11.6,
-        "desc": "",
-        "hashtags": [
-          "#riddle",
-          "#brainteaser",
-          "#puzzle",
-          "#logicpuzzle",
-          "#brainheist",
-          "#quiz"
-        ],
-        "created": "2026-11-14",
-        "created_at": "2026-11-14T23:28:21Z",
-        "caption": "A bookworm eats from page one of volume one to the last page of volume three. Everyone says 18 cm and loses $500,000 in gold bars. Can you see why the tunnel is only 7 cm? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
       }
     ]
   },
