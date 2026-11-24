@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 86,
+  "b_avg": 138,
+  "b_min": 87,
+  "s_avg": 1151,
+  "s_min": 501,
+  "title": "Riddle 064 Bottle Caps",
+  "repo": "MotivationFactory",
+  "file": "riddle_064_bottle_caps.mp4"
+ },
+ {
   "dur": 90,
   "b_avg": 59,
   "b_min": 56,
@@ -228,16 +238,6 @@
   "title": "Riddle 057 Digit101",
   "repo": "MotivationFactory",
   "file": "riddle_057_digit101.mp4"
- },
- {
-  "dur": 92,
-  "b_avg": 112,
-  "b_min": 51,
-  "s_avg": 733,
-  "s_min": 356,
-  "title": "Riddle 056 Cube27",
-  "repo": "MotivationFactory",
-  "file": "riddle_056_cube27.mp4"
  },
  {
   "dur": 35,
