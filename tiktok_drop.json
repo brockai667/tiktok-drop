@@ -357,6 +357,24 @@
     ],
     "videos": [
       {
+        "title": "Riddle 065 Nim21",
+        "file": "riddle_065_nim21.mp4",
+        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_065_nim21.mp4",
+        "size_mb": 23.2,
+        "desc": "",
+        "hashtags": [
+          "#riddle",
+          "#brainteaser",
+          "#puzzle",
+          "#logicpuzzle",
+          "#brainheist",
+          "#quiz"
+        ],
+        "created": "2026-11-25",
+        "created_at": "2026-11-25T03:14:44Z",
+        "caption": "Take 1, 2 or 3 coins. Whoever takes the LAST coin wins a gold bar worth $700,000. Go first or second? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
+      },
+      {
         "title": "Riddle 064 Bottle Caps",
         "file": "riddle_064_bottle_caps.mp4",
         "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_064_bottle_caps.mp4",
@@ -481,24 +499,6 @@
         "created": "2026-11-18",
         "created_at": "2026-11-18T01:55:59Z",
         "caption": "Four straight cuts. Most people get 8 slices. The max is 11, and the $5,000,000 vault opens only for the max. Can you find the trick? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
-      },
-      {
-        "title": "Riddle 057 Digit101",
-        "file": "riddle_057_digit101.mp4",
-        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_057_digit101.mp4",
-        "size_mb": 15.3,
-        "desc": "",
-        "hashtags": [
-          "#riddle",
-          "#brainteaser",
-          "#puzzle",
-          "#logicpuzzle",
-          "#brainheist",
-          "#quiz"
-        ],
-        "created": "2026-11-17",
-        "created_at": "2026-11-17T02:41:39Z",
-        "caption": "101 - 102 = 1 is wrong. Move exactly ONE digit to make it true and win $1,000,000 in diamonds. Can you see it? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
       }
     ]
   },

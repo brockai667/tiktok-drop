@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 100,
+  "b_avg": 64,
+  "b_min": 41,
+  "s_avg": 649,
+  "s_min": 323,
+  "title": "Riddle 065 Nim21",
+  "repo": "MotivationFactory",
+  "file": "riddle_065_nim21.mp4"
+ },
+ {
   "dur": 86,
   "b_avg": 138,
   "b_min": 87,
@@ -228,16 +238,6 @@
   "title": "Riddle 058 Pizza11",
   "repo": "MotivationFactory",
   "file": "riddle_058_pizza11.mp4"
- },
- {
-  "dur": 87,
-  "b_avg": 79,
-  "b_min": 74,
-  "s_avg": 301,
-  "s_min": 128,
-  "title": "Riddle 057 Digit101",
-  "repo": "MotivationFactory",
-  "file": "riddle_057_digit101.mp4"
  },
  {
   "dur": 35,
