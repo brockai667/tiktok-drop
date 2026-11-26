@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 101,
+  "b_avg": 93,
+  "b_min": 56,
+  "s_avg": 1301,
+  "s_min": 253,
+  "title": "Riddle 066 Horses25",
+  "repo": "MotivationFactory",
+  "file": "riddle_066_horses25.mp4"
+ },
+ {
   "dur": 100,
   "b_avg": 64,
   "b_min": 41,
@@ -228,16 +238,6 @@
   "title": "Riddle 059 Birthday",
   "repo": "MotivationFactory",
   "file": "riddle_059_birthday.mp4"
- },
- {
-  "dur": 86,
-  "b_avg": 107,
-  "b_min": 101,
-  "s_avg": 698,
-  "s_min": 490,
-  "title": "Riddle 058 Pizza11",
-  "repo": "MotivationFactory",
-  "file": "riddle_058_pizza11.mp4"
  },
  {
   "dur": 35,
