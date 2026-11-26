@@ -238,5 +238,85 @@
   "title": "Riddle 059 Birthday",
   "repo": "MotivationFactory",
   "file": "riddle_059_birthday.mp4"
+ },
+ {
+  "dur": 35,
+  "b_avg": 87,
+  "b_min": 5,
+  "s_avg": 119,
+  "s_min": 24,
+  "title": "Paper-Pulling-Nine-G",
+  "repo": "FacelessFactory",
+  "file": "paper-pulling-nine-g.mp4"
+ },
+ {
+  "dur": 35,
+  "b_avg": 106,
+  "b_min": 95,
+  "s_avg": 150,
+  "s_min": 40,
+  "title": "Paper-Tornado-On-The-Highway",
+  "repo": "FacelessFactory",
+  "file": "paper-tornado-on-the-highway.mp4"
+ },
+ {
+  "dur": 37,
+  "b_avg": 161,
+  "b_min": 155,
+  "s_avg": 188,
+  "s_min": 122,
+  "title": "Paper-Holding-Your-Breath",
+  "repo": "FacelessFactory",
+  "file": "paper-holding-your-breath.mp4"
+ },
+ {
+  "dur": 33,
+  "b_avg": 53,
+  "b_min": 36,
+  "s_avg": 181,
+  "s_min": 49,
+  "title": "Paper-Into-A-Black-Hole",
+  "repo": "FacelessFactory",
+  "file": "paper-into-a-black-hole.mp4"
+ },
+ {
+  "dur": 34,
+  "b_avg": 129,
+  "b_min": 113,
+  "s_avg": 211,
+  "s_min": 113,
+  "title": "Paper-Night-In-Antarctica",
+  "repo": "FacelessFactory",
+  "file": "paper-night-in-antarctica.mp4"
+ },
+ {
+  "dur": 34,
+  "b_avg": 149,
+  "b_min": 139,
+  "s_avg": 157,
+  "s_min": 85,
+  "title": "Paper-Rip-Current",
+  "repo": "FacelessFactory",
+  "file": "paper-rip-current.mp4"
+ },
+ {
+  "dur": 35,
+  "b_avg": 114,
+  "b_min": 89,
+  "s_avg": 163,
+  "s_min": 80,
+  "title": "Paper-Falling-Elevator",
+  "repo": "FacelessFactory",
+  "file": "paper-falling-elevator.mp4"
+ },
+ {
+  "dur": 33,
+  "b_avg": 171,
+  "b_min": 167,
+  "s_avg": 178,
+  "s_min": 80,
+  "title": "Paper-Bitten-By-A-Snake",
+  "repo": "FacelessFactory",
+  "file": "paper-bitten-by-a-snake.mp4"
  }
 ]
