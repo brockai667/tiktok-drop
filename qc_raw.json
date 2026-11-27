@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 88,
+  "b_avg": 157,
+  "b_min": 104,
+  "s_avg": 1634,
+  "s_min": 319,
+  "title": "Riddle 067 Bracket127",
+  "repo": "MotivationFactory",
+  "file": "riddle_067_bracket127.mp4"
+ },
+ {
   "dur": 101,
   "b_avg": 93,
   "b_min": 56,
@@ -230,14 +240,14 @@
   "file": "riddle_060_shepherd9.mp4"
  },
  {
-  "dur": 91,
-  "b_avg": 150,
-  "b_min": 132,
-  "s_avg": 707,
-  "s_min": 201,
-  "title": "Riddle 059 Birthday",
-  "repo": "MotivationFactory",
-  "file": "riddle_059_birthday.mp4"
+  "dur": 37,
+  "b_avg": 170,
+  "b_min": 163,
+  "s_avg": 192,
+  "s_min": 102,
+  "title": "Paper-Falling-Without-A-Parachute",
+  "repo": "FacelessFactory",
+  "file": "paper-falling-without-a-parachute.mp4"
  },
  {
   "dur": 35,
@@ -308,15 +318,5 @@
   "title": "Paper-Falling-Elevator",
   "repo": "FacelessFactory",
   "file": "paper-falling-elevator.mp4"
- },
- {
-  "dur": 33,
-  "b_avg": 171,
-  "b_min": 167,
-  "s_avg": 178,
-  "s_min": 80,
-  "title": "Paper-Bitten-By-A-Snake",
-  "repo": "FacelessFactory",
-  "file": "paper-bitten-by-a-snake.mp4"
  }
 ]
