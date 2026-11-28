@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 84,
+  "b_avg": 140,
+  "b_min": 95,
+  "s_avg": 671,
+  "s_min": 426,
+  "title": "Riddle 068 Coins Row6",
+  "repo": "MotivationFactory",
+  "file": "riddle_068_coins_row6.mp4"
+ },
+ {
   "dur": 88,
   "b_avg": 157,
   "b_min": 104,
@@ -230,14 +240,14 @@
   "file": "riddle_061_sisters8.mp4"
  },
  {
-  "dur": 79,
-  "b_avg": 141,
-  "b_min": 137,
-  "s_avg": 537,
-  "s_min": 335,
-  "title": "Riddle 060 Shepherd9",
-  "repo": "MotivationFactory",
-  "file": "riddle_060_shepherd9.mp4"
+  "dur": 32,
+  "b_avg": 81,
+  "b_min": 71,
+  "s_avg": 187,
+  "s_min": 56,
+  "title": "Paper-Car-Sinking-In-Water",
+  "repo": "FacelessFactory",
+  "file": "paper-car-sinking-in-water.mp4"
  },
  {
   "dur": 37,
@@ -308,15 +318,5 @@
   "title": "Paper-Rip-Current",
   "repo": "FacelessFactory",
   "file": "paper-rip-current.mp4"
- },
- {
-  "dur": 35,
-  "b_avg": 114,
-  "b_min": 89,
-  "s_avg": 163,
-  "s_min": 80,
-  "title": "Paper-Falling-Elevator",
-  "repo": "FacelessFactory",
-  "file": "paper-falling-elevator.mp4"
  }
 ]
