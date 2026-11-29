@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 95,
+  "b_avg": 149,
+  "b_min": 145,
+  "s_avg": 1246,
+  "s_min": 751,
+  "title": "Riddle 069 Pirates100",
+  "repo": "MotivationFactory",
+  "file": "riddle_069_pirates100.mp4"
+ },
+ {
   "dur": 84,
   "b_avg": 140,
   "b_min": 95,
@@ -230,14 +240,14 @@
   "file": "riddle_062_father40.mp4"
  },
  {
-  "dur": 81,
-  "b_avg": 161,
-  "b_min": 158,
-  "s_avg": 883,
-  "s_min": 708,
-  "title": "Riddle 061 Sisters8",
-  "repo": "MotivationFactory",
-  "file": "riddle_061_sisters8.mp4"
+  "dur": 32,
+  "b_avg": 143,
+  "b_min": 94,
+  "s_avg": 165,
+  "s_min": 119,
+  "title": "Paper-Earthquake-At-Home",
+  "repo": "FacelessFactory",
+  "file": "paper-earthquake-at-home.mp4"
  },
  {
   "dur": 32,
@@ -308,15 +318,5 @@
   "title": "Paper-Night-In-Antarctica",
   "repo": "FacelessFactory",
   "file": "paper-night-in-antarctica.mp4"
- },
- {
-  "dur": 34,
-  "b_avg": 149,
-  "b_min": 139,
-  "s_avg": 157,
-  "s_min": 85,
-  "title": "Paper-Rip-Current",
-  "repo": "FacelessFactory",
-  "file": "paper-rip-current.mp4"
  }
 ]
