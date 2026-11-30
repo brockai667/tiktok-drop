@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 85,
+  "b_avg": 158,
+  "b_min": 154,
+  "s_avg": 871,
+  "s_min": 551,
+  "title": "Riddle 070 Cake Fair",
+  "repo": "MotivationFactory",
+  "file": "riddle_070_cake_fair.mp4"
+ },
+ {
   "dur": 95,
   "b_avg": 149,
   "b_min": 145,
@@ -230,14 +240,14 @@
   "file": "riddle_063_bricks2.mp4"
  },
  {
-  "dur": 98,
-  "b_avg": 121,
-  "b_min": 106,
-  "s_avg": 706,
-  "s_min": 442,
-  "title": "Riddle 062 Father40",
-  "repo": "MotivationFactory",
-  "file": "riddle_062_father40.mp4"
+  "dur": 31,
+  "b_avg": 142,
+  "b_min": 27,
+  "s_avg": 188,
+  "s_min": 46,
+  "title": "Paper-Your-Blind-Spot",
+  "repo": "FacelessFactory",
+  "file": "paper-your-blind-spot.mp4"
  },
  {
   "dur": 32,
@@ -308,15 +318,5 @@
   "title": "Paper-Into-A-Black-Hole",
   "repo": "FacelessFactory",
   "file": "paper-into-a-black-hole.mp4"
- },
- {
-  "dur": 34,
-  "b_avg": 129,
-  "b_min": 113,
-  "s_avg": 211,
-  "s_min": 113,
-  "title": "Paper-Night-In-Antarctica",
-  "repo": "FacelessFactory",
-  "file": "paper-night-in-antarctica.mp4"
  }
 ]
