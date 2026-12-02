@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 81,
+  "b_avg": 64,
+  "b_min": 58,
+  "s_avg": 627,
+  "s_min": 391,
+  "title": "Riddle 072 Bat Ball",
+  "repo": "MotivationFactory",
+  "file": "riddle_072_bat_ball.mp4"
+ },
+ {
   "dur": 84,
   "b_avg": 124,
   "b_min": 118,
@@ -228,16 +238,6 @@
   "title": "Riddle 065 Nim21",
   "repo": "MotivationFactory",
   "file": "riddle_065_nim21.mp4"
- },
- {
-  "dur": 86,
-  "b_avg": 138,
-  "b_min": 87,
-  "s_avg": 1151,
-  "s_min": 501,
-  "title": "Riddle 064 Bottle Caps",
-  "repo": "MotivationFactory",
-  "file": "riddle_064_bottle_caps.mp4"
  },
  {
   "dur": 33,
