@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 89,
+  "b_avg": 67,
+  "b_min": 58,
+  "s_avg": 725,
+  "s_min": 425,
+  "title": "Riddle 074 Hens9",
+  "repo": "MotivationFactory",
+  "file": "riddle_074_hens9.mp4"
+ },
+ {
   "dur": 85,
   "b_avg": 161,
   "b_min": 142,
@@ -228,16 +238,6 @@
   "title": "Riddle 067 Bracket127",
   "repo": "MotivationFactory",
   "file": "riddle_067_bracket127.mp4"
- },
- {
-  "dur": 101,
-  "b_avg": 93,
-  "b_min": 56,
-  "s_avg": 1301,
-  "s_min": 253,
-  "title": "Riddle 066 Horses25",
-  "repo": "MotivationFactory",
-  "file": "riddle_066_horses25.mp4"
  },
  {
   "dur": 33,
