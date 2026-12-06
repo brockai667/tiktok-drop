@@ -357,6 +357,24 @@
     ],
     "videos": [
       {
+        "title": "Riddle 075 Avg60",
+        "file": "riddle_075_avg60.mp4",
+        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_075_avg60.mp4",
+        "size_mb": 14.9,
+        "desc": "",
+        "hashtags": [
+          "#riddle",
+          "#brainteaser",
+          "#puzzle",
+          "#logicpuzzle",
+          "#brainheist",
+          "#quiz"
+        ],
+        "created": "2026-12-06",
+        "created_at": "2026-12-06T01:20:39Z",
+        "caption": "You drive 1 km at 30 km/h. How fast must the second km be to average 60? Almost everyone says 90 - and loses a $1,000,000 cube of cash. #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
+      },
+      {
         "title": "Riddle 074 Hens9",
         "file": "riddle_074_hens9.mp4",
         "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_074_hens9.mp4",
@@ -481,24 +499,6 @@
         "created": "2026-11-28",
         "created_at": "2026-11-28T02:17:56Z",
         "caption": "Six coins, one rival, a $5,000,000 vault. Grab the bigger end and you lose 9 to 18. Can you win going first? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
-      },
-      {
-        "title": "Riddle 067 Bracket127",
-        "file": "riddle_067_bracket127.mp4",
-        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_067_bracket127.mp4",
-        "size_mb": 21.4,
-        "desc": "",
-        "hashtags": [
-          "#riddle",
-          "#brainteaser",
-          "#puzzle",
-          "#logicpuzzle",
-          "#brainheist",
-          "#quiz"
-        ],
-        "created": "2026-11-27",
-        "created_at": "2026-11-27T02:30:17Z",
-        "caption": "128 fighters, one champion, $1,000,000 in diamonds. How many matches does the knockout take? Most people say 64. #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
       }
     ]
   },
