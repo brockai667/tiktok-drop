@@ -357,6 +357,24 @@
     ],
     "videos": [
       {
+        "title": "Riddle 076 Second Place",
+        "file": "riddle_076_second_place.mp4",
+        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_076_second_place.mp4",
+        "size_mb": 34.8,
+        "desc": "",
+        "hashtags": [
+          "#riddle",
+          "#brainteaser",
+          "#puzzle",
+          "#logicpuzzle",
+          "#brainheist",
+          "#quiz"
+        ],
+        "created": "2026-12-07",
+        "created_at": "2026-12-07T01:32:35Z",
+        "caption": "You pass the runner in second place. What place are you in now? Almost everyone says first - and loses $500,000 in gold. #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
+      },
+      {
         "title": "Riddle 075 Avg60",
         "file": "riddle_075_avg60.mp4",
         "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_075_avg60.mp4",
@@ -481,24 +499,6 @@
         "created": "2026-11-29",
         "created_at": "2026-11-29T00:53:35Z",
         "caption": "You're the boss pirate. Split 100 gold or swim in an icy fjord. Keep all 100 and you're overboard. How much can you keep? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
-      },
-      {
-        "title": "Riddle 068 Coins Row6",
-        "file": "riddle_068_coins_row6.mp4",
-        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_068_coins_row6.mp4",
-        "size_mb": 18.4,
-        "desc": "",
-        "hashtags": [
-          "#riddle",
-          "#brainteaser",
-          "#puzzle",
-          "#logicpuzzle",
-          "#brainheist",
-          "#quiz"
-        ],
-        "created": "2026-11-28",
-        "created_at": "2026-11-28T02:17:56Z",
-        "caption": "Six coins, one rival, a $5,000,000 vault. Grab the bigger end and you lose 9 to 18. Can you win going first? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
       }
     ]
   },
