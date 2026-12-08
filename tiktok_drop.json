@@ -357,6 +357,24 @@
     ],
     "videos": [
       {
+        "title": "Riddle 077 Chimes11",
+        "file": "riddle_077_chimes11.mp4",
+        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_077_chimes11.mp4",
+        "size_mb": 18.9,
+        "desc": "",
+        "hashtags": [
+          "#riddle",
+          "#brainteaser",
+          "#puzzle",
+          "#logicpuzzle",
+          "#brainheist",
+          "#quiz"
+        ],
+        "created": "2026-12-08",
+        "created_at": "2026-12-08T06:37:25Z",
+        "caption": "A bell strikes 6 times in 5 seconds. How long to strike 12? Almost everyone says 10. Comment your answer before the reveal! #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
+      },
+      {
         "title": "Riddle 076 Second Place",
         "file": "riddle_076_second_place.mp4",
         "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_076_second_place.mp4",
@@ -481,24 +499,6 @@
         "created": "2026-11-30",
         "created_at": "2026-11-30T01:42:17Z",
         "caption": "Two rivals, one strawberry cake, $500,000 in gold if NEITHER complains. A ruler cut fails (9 vs 11). The genius fix needs just one cut and zero rulers. Can you see it before the reveal? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
-      },
-      {
-        "title": "Riddle 069 Pirates100",
-        "file": "riddle_069_pirates100.mp4",
-        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_069_pirates100.mp4",
-        "size_mb": 25.3,
-        "desc": "",
-        "hashtags": [
-          "#riddle",
-          "#brainteaser",
-          "#puzzle",
-          "#logicpuzzle",
-          "#brainheist",
-          "#quiz"
-        ],
-        "created": "2026-11-29",
-        "created_at": "2026-11-29T00:53:35Z",
-        "caption": "You're the boss pirate. Split 100 gold or swim in an icy fjord. Keep all 100 and you're overboard. How much can you keep? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
       }
     ]
   },

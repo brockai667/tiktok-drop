@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 86,
+  "b_avg": 120,
+  "b_min": 89,
+  "s_avg": 735,
+  "s_min": 361,
+  "title": "Riddle 077 Chimes11",
+  "repo": "MotivationFactory",
+  "file": "riddle_077_chimes11.mp4"
+ },
+ {
   "dur": 84,
   "b_avg": 138,
   "b_min": 134,
@@ -228,16 +238,6 @@
   "title": "Riddle 070 Cake Fair",
   "repo": "MotivationFactory",
   "file": "riddle_070_cake_fair.mp4"
- },
- {
-  "dur": 95,
-  "b_avg": 149,
-  "b_min": 145,
-  "s_avg": 1246,
-  "s_min": 751,
-  "title": "Riddle 069 Pirates100",
-  "repo": "MotivationFactory",
-  "file": "riddle_069_pirates100.mp4"
  },
  {
   "dur": 33,
