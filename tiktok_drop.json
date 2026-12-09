@@ -357,6 +357,24 @@
     ],
     "videos": [
       {
+        "title": "Riddle 078 Bacteria",
+        "file": "riddle_078_bacteria.mp4",
+        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_078_bacteria.mp4",
+        "size_mb": 18.4,
+        "desc": "",
+        "hashtags": [
+          "#riddle",
+          "#brainteaser",
+          "#puzzle",
+          "#logicpuzzle",
+          "#brainheist",
+          "#quiz"
+        ],
+        "created": "2026-12-09",
+        "created_at": "2026-12-09T04:24:59Z",
+        "caption": "Bacteria double every minute and the jar is full at noon. When was it HALF full? Most people say 11:30... #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
+      },
+      {
         "title": "Riddle 077 Chimes11",
         "file": "riddle_077_chimes11.mp4",
         "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_077_chimes11.mp4",
@@ -481,24 +499,6 @@
         "created": "2026-12-01",
         "created_at": "2026-12-01T09:11:07Z",
         "caption": "Two riders, two camels, and a $2,000,000 chest for whoever's camel reaches the gate LAST. So nobody moves for days... until two whispered words turn the standoff into a full-speed race. Can you guess the two words before the reveal? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
-      },
-      {
-        "title": "Riddle 070 Cake Fair",
-        "file": "riddle_070_cake_fair.mp4",
-        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_070_cake_fair.mp4",
-        "size_mb": 22.9,
-        "desc": "",
-        "hashtags": [
-          "#riddle",
-          "#brainteaser",
-          "#puzzle",
-          "#logicpuzzle",
-          "#brainheist",
-          "#quiz"
-        ],
-        "created": "2026-11-30",
-        "created_at": "2026-11-30T01:42:17Z",
-        "caption": "Two rivals, one strawberry cake, $500,000 in gold if NEITHER complains. A ruler cut fails (9 vs 11). The genius fix needs just one cut and zero rulers. Can you see it before the reveal? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
       }
     ]
   },

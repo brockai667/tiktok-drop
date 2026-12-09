@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 95,
+  "b_avg": 143,
+  "b_min": 138,
+  "s_avg": 907,
+  "s_min": 650,
+  "title": "Riddle 078 Bacteria",
+  "repo": "MotivationFactory",
+  "file": "riddle_078_bacteria.mp4"
+ },
+ {
   "dur": 86,
   "b_avg": 120,
   "b_min": 89,
@@ -228,16 +238,6 @@
   "title": "Riddle 071 Slow Camel",
   "repo": "MotivationFactory",
   "file": "riddle_071_slow_camel.mp4"
- },
- {
-  "dur": 85,
-  "b_avg": 158,
-  "b_min": 154,
-  "s_avg": 871,
-  "s_min": 551,
-  "title": "Riddle 070 Cake Fair",
-  "repo": "MotivationFactory",
-  "file": "riddle_070_cake_fair.mp4"
  },
  {
   "dur": 33,
