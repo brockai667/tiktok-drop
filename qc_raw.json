@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 93,
+  "b_avg": 124,
+  "b_min": 108,
+  "s_avg": 742,
+  "s_min": 523,
+  "title": "Riddle 079 Ladder Tide",
+  "repo": "MotivationFactory",
+  "file": "riddle_079_ladder_tide.mp4"
+ },
+ {
   "dur": 95,
   "b_avg": 143,
   "b_min": 138,
@@ -228,16 +238,6 @@
   "title": "Riddle 072 Bat Ball",
   "repo": "MotivationFactory",
   "file": "riddle_072_bat_ball.mp4"
- },
- {
-  "dur": 84,
-  "b_avg": 124,
-  "b_min": 118,
-  "s_avg": 1198,
-  "s_min": 771,
-  "title": "Riddle 071 Slow Camel",
-  "repo": "MotivationFactory",
-  "file": "riddle_071_slow_camel.mp4"
  },
  {
   "dur": 33,
