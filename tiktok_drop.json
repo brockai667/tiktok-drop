@@ -357,6 +357,24 @@
     ],
     "videos": [
       {
+        "title": "Riddle 080 Pills30",
+        "file": "riddle_080_pills30.mp4",
+        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_080_pills30.mp4",
+        "size_mb": 14.3,
+        "desc": "",
+        "hashtags": [
+          "#riddle",
+          "#brainteaser",
+          "#puzzle",
+          "#logicpuzzle",
+          "#brainheist",
+          "#quiz"
+        ],
+        "created": "2026-12-11",
+        "created_at": "2026-12-11T09:56:15Z",
+        "caption": "A $700,000 gold bar rides on one answer: 3 pills, one every 30 minutes. How long until they're gone? Most people say 90 minutes. #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
+      },
+      {
         "title": "Riddle 079 Ladder Tide",
         "file": "riddle_079_ladder_tide.mp4",
         "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_079_ladder_tide.mp4",
@@ -481,24 +499,6 @@
         "created": "2026-12-03",
         "created_at": "2026-12-03T20:22:34Z",
         "caption": "Most people answer 100 minutes in two seconds... and lose the $5,000,000 vault. Can you beat it? #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
-      },
-      {
-        "title": "Riddle 072 Bat Ball",
-        "file": "riddle_072_bat_ball.mp4",
-        "url": "https://github.com/brockai667/MotivationFactory/releases/download/media/riddle_072_bat_ball.mp4",
-        "size_mb": 15.3,
-        "desc": "",
-        "hashtags": [
-          "#riddle",
-          "#brainteaser",
-          "#puzzle",
-          "#logicpuzzle",
-          "#brainheist",
-          "#quiz"
-        ],
-        "created": "2026-12-02",
-        "created_at": "2026-12-02T15:52:24Z",
-        "caption": "A bat and a ball cost $1.10. The bat costs $1 more than the ball. Your gut says 10 cents... and your gut is wrong. #riddle #brainteaser #puzzle #logicpuzzle #brainheist #quiz\nMusic: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0"
       }
     ]
   },
