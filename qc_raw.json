@@ -290,11 +290,7 @@
   "file": "paper-falling-without-a-parachute.mp4"
  },
  {
-  "dur": 35,
-  "b_avg": 87,
-  "b_min": 5,
-  "s_avg": 119,
-  "s_min": 24,
+  "err": "HTTP Error 504: Gateway Time-out",
   "title": "Paper-Pulling-Nine-G",
   "repo": "FacelessFactory",
   "file": "paper-pulling-nine-g.mp4"
