@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 90,
+  "b_avg": 156,
+  "b_min": 111,
+  "s_avg": 657,
+  "s_min": 269,
+  "title": "Riddle 082 Rule72",
+  "repo": "MotivationFactory",
+  "file": "riddle_082_rule72.mp4"
+ },
+ {
   "dur": 84,
   "b_avg": 166,
   "b_min": 120,
@@ -230,16 +240,6 @@
   "file": "riddle_075_avg60.mp4"
  },
  {
-  "dur": 89,
-  "b_avg": 67,
-  "b_min": 58,
-  "s_avg": 725,
-  "s_min": 425,
-  "title": "Riddle 074 Hens9",
-  "repo": "MotivationFactory",
-  "file": "riddle_074_hens9.mp4"
- },
- {
   "dur": 33,
   "b_avg": 134,
   "b_min": 103,
@@ -290,7 +290,11 @@
   "file": "paper-falling-without-a-parachute.mp4"
  },
  {
-  "err": "HTTP Error 504: Gateway Time-out",
+  "dur": 35,
+  "b_avg": 87,
+  "b_min": 5,
+  "s_avg": 119,
+  "s_min": 24,
   "title": "Paper-Pulling-Nine-G",
   "repo": "FacelessFactory",
   "file": "paper-pulling-nine-g.mp4"
