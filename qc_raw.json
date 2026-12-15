@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 89,
+  "b_avg": 99,
+  "b_min": 76,
+  "s_avg": 696,
+  "s_min": 430,
+  "title": "Riddle 083 Boat Stone",
+  "repo": "MotivationFactory",
+  "file": "riddle_083_boat_stone.mp4"
+ },
+ {
   "dur": 90,
   "b_avg": 156,
   "b_min": 111,
@@ -228,16 +238,6 @@
   "title": "Riddle 076 Second Place",
   "repo": "MotivationFactory",
   "file": "riddle_076_second_place.mp4"
- },
- {
-  "dur": 94,
-  "b_avg": 146,
-  "b_min": 140,
-  "s_avg": 812,
-  "s_min": 506,
-  "title": "Riddle 075 Avg60",
-  "repo": "MotivationFactory",
-  "file": "riddle_075_avg60.mp4"
  },
  {
   "dur": 33,
