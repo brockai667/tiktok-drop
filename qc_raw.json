@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 88,
+  "b_avg": 76,
+  "b_min": 50,
+  "s_avg": 597,
+  "s_min": 329,
+  "title": "Riddle 084 Ice Glass",
+  "repo": "MotivationFactory",
+  "file": "riddle_084_ice_glass.mp4"
+ },
+ {
   "dur": 89,
   "b_avg": 99,
   "b_min": 76,
@@ -228,16 +238,6 @@
   "title": "Riddle 077 Chimes11",
   "repo": "MotivationFactory",
   "file": "riddle_077_chimes11.mp4"
- },
- {
-  "dur": 84,
-  "b_avg": 138,
-  "b_min": 134,
-  "s_avg": 1277,
-  "s_min": 653,
-  "title": "Riddle 076 Second Place",
-  "repo": "MotivationFactory",
-  "file": "riddle_076_second_place.mp4"
  },
  {
   "dur": 33,
