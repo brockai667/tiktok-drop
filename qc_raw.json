@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 82,
+  "b_avg": 126,
+  "b_min": 105,
+  "s_avg": 603,
+  "s_min": 333,
+  "title": "Riddle 085 Bear White",
+  "repo": "MotivationFactory",
+  "file": "riddle_085_bear_white.mp4"
+ },
+ {
   "dur": 88,
   "b_avg": 76,
   "b_min": 50,
@@ -228,16 +238,6 @@
   "title": "Riddle 078 Bacteria",
   "repo": "MotivationFactory",
   "file": "riddle_078_bacteria.mp4"
- },
- {
-  "dur": 86,
-  "b_avg": 120,
-  "b_min": 89,
-  "s_avg": 735,
-  "s_min": 361,
-  "title": "Riddle 077 Chimes11",
-  "repo": "MotivationFactory",
-  "file": "riddle_077_chimes11.mp4"
  },
  {
   "dur": 33,
