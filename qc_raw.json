@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 101,
+  "b_avg": 56,
+  "b_min": 39,
+  "s_avg": 579,
+  "s_min": 117,
+  "title": "Riddle 086 Cliff Rope",
+  "repo": "MotivationFactory",
+  "file": "riddle_086_cliff_rope.mp4"
+ },
+ {
   "dur": 82,
   "b_avg": 126,
   "b_min": 105,
@@ -228,16 +238,6 @@
   "title": "Riddle 079 Ladder Tide",
   "repo": "MotivationFactory",
   "file": "riddle_079_ladder_tide.mp4"
- },
- {
-  "dur": 95,
-  "b_avg": 143,
-  "b_min": 138,
-  "s_avg": 907,
-  "s_min": 650,
-  "title": "Riddle 078 Bacteria",
-  "repo": "MotivationFactory",
-  "file": "riddle_078_bacteria.mp4"
  },
  {
   "dur": 33,
