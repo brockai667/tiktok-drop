@@ -1,5 +1,15 @@
 [
  {
+  "dur": 26,
+  "b_avg": 150,
+  "b_min": 115,
+  "s_avg": 802,
+  "s_min": 204,
+  "title": "Case-Antikythera-Mechanism",
+  "repo": "coldcasedaily667",
+  "file": "case-antikythera-mechanism.mp4"
+ },
+ {
   "dur": 28,
   "b_avg": 128,
   "b_min": 112,
@@ -68,16 +78,6 @@
   "title": "Case-The-Mad-Trapper-Of-Rat-River",
   "repo": "coldcasedaily667",
   "file": "case-the-mad-trapper-of-rat-river.mp4"
- },
- {
-  "dur": 30,
-  "b_avg": 127,
-  "b_min": 125,
-  "s_avg": 1818,
-  "s_min": 560,
-  "title": "Case-Theodosia-Burr-Alston-Disappear",
-  "repo": "coldcasedaily667",
-  "file": "case-theodosia-burr-alston-disappearance.mp4"
  },
  {
   "dur": 22,
@@ -240,6 +240,16 @@
   "file": "riddle_079_ladder_tide.mp4"
  },
  {
+  "dur": 34,
+  "b_avg": 156,
+  "b_min": 148,
+  "s_avg": 197,
+  "s_min": 134,
+  "title": "Paper-Stung-By-A-Jellyfish",
+  "repo": "FacelessFactory",
+  "file": "paper-stung-by-a-jellyfish.mp4"
+ },
+ {
   "dur": 33,
   "b_avg": 134,
   "b_min": 103,
@@ -308,15 +318,5 @@
   "title": "Paper-Tornado-On-The-Highway",
   "repo": "FacelessFactory",
   "file": "paper-tornado-on-the-highway.mp4"
- },
- {
-  "dur": 37,
-  "b_avg": 161,
-  "b_min": 155,
-  "s_avg": 188,
-  "s_min": 122,
-  "title": "Paper-Holding-Your-Breath",
-  "repo": "FacelessFactory",
-  "file": "paper-holding-your-breath.mp4"
  }
 ]
