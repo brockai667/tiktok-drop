@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 81,
+  "b_avg": 90,
+  "b_min": 36,
+  "s_avg": 458,
+  "s_min": 189,
+  "title": "Riddle 087 Socks3",
+  "repo": "MotivationFactory",
+  "file": "riddle_087_socks3.mp4"
+ },
+ {
   "dur": 101,
   "b_avg": 56,
   "b_min": 39,
@@ -230,14 +240,14 @@
   "file": "riddle_080_pills30.mp4"
  },
  {
-  "dur": 93,
-  "b_avg": 124,
-  "b_min": 108,
-  "s_avg": 742,
-  "s_min": 523,
-  "title": "Riddle 079 Ladder Tide",
-  "repo": "MotivationFactory",
-  "file": "riddle_079_ladder_tide.mp4"
+  "dur": 33,
+  "b_avg": 89,
+  "b_min": 68,
+  "s_avg": 133,
+  "s_min": 91,
+  "title": "Paper-Christmas-Tree-Fire",
+  "repo": "FacelessFactory",
+  "file": "paper-christmas-tree-fire.mp4"
  },
  {
   "dur": 34,
@@ -308,15 +318,5 @@
   "title": "Paper-Pulling-Nine-G",
   "repo": "FacelessFactory",
   "file": "paper-pulling-nine-g.mp4"
- },
- {
-  "dur": 35,
-  "b_avg": 106,
-  "b_min": 95,
-  "s_avg": 150,
-  "s_min": 40,
-  "title": "Paper-Tornado-On-The-Highway",
-  "repo": "FacelessFactory",
-  "file": "paper-tornado-on-the-highway.mp4"
  }
 ]
