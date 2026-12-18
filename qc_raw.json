@@ -1,5 +1,15 @@
 [
  {
+  "dur": 28,
+  "b_avg": 150,
+  "b_min": 117,
+  "s_avg": 915,
+  "s_min": 302,
+  "title": "Case-Star-Of-Bethlehem",
+  "repo": "coldcasedaily667",
+  "file": "case-star-of-bethlehem.mp4"
+ },
+ {
   "dur": 26,
   "b_avg": 150,
   "b_min": 115,
@@ -68,16 +78,6 @@
   "title": "Case-The-Piltdown-Man-Hoax",
   "repo": "coldcasedaily667",
   "file": "case-the-piltdown-man-hoax.mp4"
- },
- {
-  "dur": 30,
-  "b_avg": 123,
-  "b_min": 105,
-  "s_avg": 1500,
-  "s_min": 218,
-  "title": "Case-The-Mad-Trapper-Of-Rat-River",
-  "repo": "coldcasedaily667",
-  "file": "case-the-mad-trapper-of-rat-river.mp4"
  },
  {
   "dur": 22,
