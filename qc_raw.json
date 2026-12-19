@@ -1,5 +1,15 @@
 [
  {
+  "dur": 23,
+  "b_avg": 146,
+  "b_min": 113,
+  "s_avg": 469,
+  "s_min": 68,
+  "title": "Case-Saint-Nicholas-Bones",
+  "repo": "coldcasedaily667",
+  "file": "case-saint-nicholas-bones.mp4"
+ },
+ {
   "dur": 28,
   "b_avg": 150,
   "b_min": 117,
@@ -68,16 +78,6 @@
   "title": "Case-The-Hope-Diamond-Curse",
   "repo": "coldcasedaily667",
   "file": "case-the-hope-diamond-curse.mp4"
- },
- {
-  "dur": 30,
-  "b_avg": 130,
-  "b_min": 126,
-  "s_avg": 1880,
-  "s_min": 573,
-  "title": "Case-The-Piltdown-Man-Hoax",
-  "repo": "coldcasedaily667",
-  "file": "case-the-piltdown-man-hoax.mp4"
  },
  {
   "dur": 22,
@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 84,
+  "b_avg": 147,
+  "b_min": 92,
+  "s_avg": 702,
+  "s_min": 439,
+  "title": "Riddle 088 Lions3",
+  "repo": "MotivationFactory",
+  "file": "riddle_088_lions3.mp4"
+ },
+ {
   "dur": 81,
   "b_avg": 90,
   "b_min": 36,
@@ -230,14 +240,14 @@
   "file": "riddle_081_discount75.mp4"
  },
  {
-  "dur": 81,
-  "b_avg": 130,
-  "b_min": 89,
-  "s_avg": 714,
-  "s_min": 96,
-  "title": "Riddle 080 Pills30",
-  "repo": "MotivationFactory",
-  "file": "riddle_080_pills30.mp4"
+  "dur": 31,
+  "b_avg": 111,
+  "b_min": 69,
+  "s_avg": 246,
+  "s_min": 123,
+  "title": "Paper-Choking-Alone",
+  "repo": "FacelessFactory",
+  "file": "paper-choking-alone.mp4"
  },
  {
   "dur": 33,
@@ -308,15 +318,5 @@
   "title": "Paper-Falling-Without-A-Parachute",
   "repo": "FacelessFactory",
   "file": "paper-falling-without-a-parachute.mp4"
- },
- {
-  "dur": 35,
-  "b_avg": 87,
-  "b_min": 5,
-  "s_avg": 119,
-  "s_min": 24,
-  "title": "Paper-Pulling-Nine-G",
-  "repo": "FacelessFactory",
-  "file": "paper-pulling-nine-g.mp4"
  }
 ]
