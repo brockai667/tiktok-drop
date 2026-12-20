@@ -1,5 +1,15 @@
 [
  {
+  "dur": 25,
+  "b_avg": 159,
+  "b_min": 124,
+  "s_avg": 699,
+  "s_min": 223,
+  "title": "Case-Stone-Of-Scone",
+  "repo": "coldcasedaily667",
+  "file": "case-stone-of-scone.mp4"
+ },
+ {
   "dur": 23,
   "b_avg": 146,
   "b_min": 113,
@@ -68,16 +78,6 @@
   "title": "Case-The-Kalahari-Sky-Fireballs",
   "repo": "coldcasedaily667",
   "file": "case-the-kalahari-sky-fireballs.mp4"
- },
- {
-  "dur": 29,
-  "b_avg": 132,
-  "b_min": 127,
-  "s_avg": 1891,
-  "s_min": 612,
-  "title": "Case-The-Hope-Diamond-Curse",
-  "repo": "coldcasedaily667",
-  "file": "case-the-hope-diamond-curse.mp4"
  },
  {
   "dur": 22,
@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 86,
+  "b_avg": 95,
+  "b_min": 91,
+  "s_avg": 768,
+  "s_min": 217,
+  "title": "Riddle 089 Apple Basket",
+  "repo": "MotivationFactory",
+  "file": "riddle_089_apple_basket.mp4"
+ },
+ {
   "dur": 84,
   "b_avg": 147,
   "b_min": 92,
@@ -230,14 +240,14 @@
   "file": "riddle_082_rule72.mp4"
  },
  {
-  "dur": 84,
-  "b_avg": 166,
-  "b_min": 120,
-  "s_avg": 704,
-  "s_min": 192,
-  "title": "Riddle 081 Discount75",
-  "repo": "MotivationFactory",
-  "file": "riddle_081_discount75.mp4"
+  "dur": 34,
+  "b_avg": 82,
+  "b_min": 55,
+  "s_avg": 348,
+  "s_min": 85,
+  "title": "Paper-Smoke-At-Night",
+  "repo": "FacelessFactory",
+  "file": "paper-smoke-at-night.mp4"
  },
  {
   "dur": 31,
@@ -308,15 +318,5 @@
   "title": "Paper-Car-Sinking-In-Water",
   "repo": "FacelessFactory",
   "file": "paper-car-sinking-in-water.mp4"
- },
- {
-  "dur": 37,
-  "b_avg": 170,
-  "b_min": 163,
-  "s_avg": 192,
-  "s_min": 102,
-  "title": "Paper-Falling-Without-A-Parachute",
-  "repo": "FacelessFactory",
-  "file": "paper-falling-without-a-parachute.mp4"
  }
 ]
