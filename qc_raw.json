@@ -1,5 +1,15 @@
 [
  {
+  "dur": 21,
+  "b_avg": 158,
+  "b_min": 134,
+  "s_avg": 486,
+  "s_min": 283,
+  "title": "Case-Copper-Scroll",
+  "repo": "coldcasedaily667",
+  "file": "case-copper-scroll.mp4"
+ },
+ {
   "dur": 25,
   "b_avg": 159,
   "b_min": 124,
@@ -68,16 +78,6 @@
   "title": "Case-The-Montserrat-Vanishing-Hikers",
   "repo": "coldcasedaily667",
   "file": "case-the-montserrat-vanishing-hikers.mp4"
- },
- {
-  "dur": 27,
-  "b_avg": 128,
-  "b_min": 124,
-  "s_avg": 1676,
-  "s_min": 567,
-  "title": "Case-The-Kalahari-Sky-Fireballs",
-  "repo": "coldcasedaily667",
-  "file": "case-the-kalahari-sky-fireballs.mp4"
  },
  {
   "dur": 22,
@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 82,
+  "b_avg": 120,
+  "b_min": 114,
+  "s_avg": 517,
+  "s_min": 294,
+  "title": "Riddle 090 Glasses6",
+  "repo": "MotivationFactory",
+  "file": "riddle_090_glasses6.mp4"
+ },
+ {
   "dur": 86,
   "b_avg": 95,
   "b_min": 91,
@@ -230,14 +240,14 @@
   "file": "riddle_083_boat_stone.mp4"
  },
  {
-  "dur": 90,
-  "b_avg": 156,
-  "b_min": 111,
-  "s_avg": 657,
-  "s_min": 269,
-  "title": "Riddle 082 Rule72",
-  "repo": "MotivationFactory",
-  "file": "riddle_082_rule72.mp4"
+  "dur": 37,
+  "b_avg": 104,
+  "b_min": 68,
+  "s_avg": 180,
+  "s_min": 108,
+  "title": "Paper-Lost-In-The-Woods",
+  "repo": "FacelessFactory",
+  "file": "paper-lost-in-the-woods.mp4"
  },
  {
   "dur": 34,
@@ -308,15 +318,5 @@
   "title": "Paper-Earthquake-At-Home",
   "repo": "FacelessFactory",
   "file": "paper-earthquake-at-home.mp4"
- },
- {
-  "dur": 32,
-  "b_avg": 81,
-  "b_min": 71,
-  "s_avg": 187,
-  "s_min": 56,
-  "title": "Paper-Car-Sinking-In-Water",
-  "repo": "FacelessFactory",
-  "file": "paper-car-sinking-in-water.mp4"
  }
 ]
