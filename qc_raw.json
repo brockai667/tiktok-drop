@@ -1,6 +1,16 @@
 [
  {
   "dur": 21,
+  "b_avg": 168,
+  "b_min": 155,
+  "s_avg": 411,
+  "s_min": 243,
+  "title": "Case-Dorabella-Cipher",
+  "repo": "coldcasedaily667",
+  "file": "case-dorabella-cipher.mp4"
+ },
+ {
+  "dur": 21,
   "b_avg": 158,
   "b_min": 134,
   "s_avg": 486,
@@ -68,16 +78,6 @@
   "title": "Case-The-Gobi-Desert-Lights-Mystery",
   "repo": "coldcasedaily667",
   "file": "case-the-gobi-desert-lights-mystery.mp4"
- },
- {
-  "dur": 27,
-  "b_avg": 132,
-  "b_min": 124,
-  "s_avg": 1632,
-  "s_min": 589,
-  "title": "Case-The-Montserrat-Vanishing-Hikers",
-  "repo": "coldcasedaily667",
-  "file": "case-the-montserrat-vanishing-hikers.mp4"
  },
  {
   "dur": 22,
@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 83,
+  "b_avg": 139,
+  "b_min": 136,
+  "s_avg": 2434,
+  "s_min": 2021,
+  "title": "Riddle 091 Trees10",
+  "repo": "MotivationFactory",
+  "file": "riddle_091_trees10.mp4"
+ },
+ {
   "dur": 82,
   "b_avg": 120,
   "b_min": 114,
@@ -230,14 +240,14 @@
   "file": "riddle_084_ice_glass.mp4"
  },
  {
-  "dur": 89,
-  "b_avg": 99,
-  "b_min": 76,
-  "s_avg": 696,
-  "s_min": 430,
-  "title": "Riddle 083 Boat Stone",
-  "repo": "MotivationFactory",
-  "file": "riddle_083_boat_stone.mp4"
+  "dur": 38,
+  "b_avg": 154,
+  "b_min": 130,
+  "s_avg": 251,
+  "s_min": 182,
+  "title": "Paper-Someone-Just-Collapsed",
+  "repo": "FacelessFactory",
+  "file": "paper-someone-just-collapsed.mp4"
  },
  {
   "dur": 37,
@@ -308,15 +318,5 @@
   "title": "Paper-Your-Blind-Spot",
   "repo": "FacelessFactory",
   "file": "paper-your-blind-spot.mp4"
- },
- {
-  "dur": 32,
-  "b_avg": 143,
-  "b_min": 94,
-  "s_avg": 165,
-  "s_min": 119,
-  "title": "Paper-Earthquake-At-Home",
-  "repo": "FacelessFactory",
-  "file": "paper-earthquake-at-home.mp4"
  }
 ]
