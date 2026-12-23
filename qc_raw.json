@@ -1,5 +1,15 @@
 [
  {
+  "dur": 23,
+  "b_avg": 143,
+  "b_min": 100,
+  "s_avg": 660,
+  "s_min": 137,
+  "title": "Case-Shugborough-Inscription",
+  "repo": "coldcasedaily667",
+  "file": "case-shugborough-inscription.mp4"
+ },
+ {
   "dur": 21,
   "b_avg": 168,
   "b_min": 155,
@@ -68,16 +78,6 @@
   "title": "Case-Kettle-Moraine-Ufo-Sightings",
   "repo": "coldcasedaily667",
   "file": "case-kettle-moraine-ufo-sightings.mp4"
- },
- {
-  "dur": 26,
-  "b_avg": 126,
-  "b_min": 122,
-  "s_avg": 1575,
-  "s_min": 487,
-  "title": "Case-The-Gobi-Desert-Lights-Mystery",
-  "repo": "coldcasedaily667",
-  "file": "case-the-gobi-desert-lights-mystery.mp4"
  },
  {
   "dur": 22,
@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 84,
+  "b_avg": 127,
+  "b_min": 103,
+  "s_avg": 567,
+  "s_min": 249,
+  "title": "Riddle 092 Elephant",
+  "repo": "MotivationFactory",
+  "file": "riddle_092_elephant.mp4"
+ },
+ {
   "dur": 83,
   "b_avg": 139,
   "b_min": 136,
@@ -230,14 +240,14 @@
   "file": "riddle_085_bear_white.mp4"
  },
  {
-  "dur": 88,
-  "b_avg": 76,
-  "b_min": 50,
-  "s_avg": 597,
-  "s_min": 329,
-  "title": "Riddle 084 Ice Glass",
-  "repo": "MotivationFactory",
-  "file": "riddle_084_ice_glass.mp4"
+  "dur": 39,
+  "b_avg": 123,
+  "b_min": 66,
+  "s_avg": 391,
+  "s_min": 112,
+  "title": "Paper-One-Breath-Down",
+  "repo": "FacelessFactory",
+  "file": "paper-one-breath-down.mp4"
  },
  {
   "dur": 38,
@@ -308,15 +318,5 @@
   "title": "Paper-Alone-In-A-Life-Raft",
   "repo": "FacelessFactory",
   "file": "paper-alone-in-a-life-raft.mp4"
- },
- {
-  "dur": 31,
-  "b_avg": 142,
-  "b_min": 27,
-  "s_avg": 188,
-  "s_min": 46,
-  "title": "Paper-Your-Blind-Spot",
-  "repo": "FacelessFactory",
-  "file": "paper-your-blind-spot.mp4"
  }
 ]
