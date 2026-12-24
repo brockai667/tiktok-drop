@@ -1,5 +1,15 @@
 [
  {
+  "dur": 26,
+  "b_avg": 165,
+  "b_min": 155,
+  "s_avg": 738,
+  "s_min": 414,
+  "title": "Case-Piri-Reis-Map",
+  "repo": "coldcasedaily667",
+  "file": "case-piri-reis-map.mp4"
+ },
+ {
   "dur": 23,
   "b_avg": 143,
   "b_min": 100,
@@ -68,16 +78,6 @@
   "title": "Case-Antikythera-Mechanism",
   "repo": "coldcasedaily667",
   "file": "case-antikythera-mechanism.mp4"
- },
- {
-  "dur": 28,
-  "b_avg": 128,
-  "b_min": 112,
-  "s_avg": 1802,
-  "s_min": 571,
-  "title": "Case-Kettle-Moraine-Ufo-Sightings",
-  "repo": "coldcasedaily667",
-  "file": "case-kettle-moraine-ufo-sightings.mp4"
  },
  {
   "dur": 22,
@@ -240,6 +240,16 @@
   "file": "riddle_085_bear_white.mp4"
  },
  {
+  "dur": 36,
+  "b_avg": 108,
+  "b_min": 81,
+  "s_avg": 228,
+  "s_min": 98,
+  "title": "Paper-Flood-On-The-Road",
+  "repo": "FacelessFactory",
+  "file": "paper-flood-on-the-road.mp4"
+ },
+ {
   "dur": 39,
   "b_avg": 123,
   "b_min": 66,
@@ -308,15 +318,5 @@
   "title": "Paper-Stung-By-A-Jellyfish",
   "repo": "FacelessFactory",
   "file": "paper-stung-by-a-jellyfish.mp4"
- },
- {
-  "dur": 33,
-  "b_avg": 134,
-  "b_min": 103,
-  "s_avg": 151,
-  "s_min": 30,
-  "title": "Paper-Alone-In-A-Life-Raft",
-  "repo": "FacelessFactory",
-  "file": "paper-alone-in-a-life-raft.mp4"
  }
 ]
