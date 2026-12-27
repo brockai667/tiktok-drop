@@ -1,5 +1,15 @@
 [
  {
+  "dur": 24,
+  "b_avg": 162,
+  "b_min": 157,
+  "s_avg": 630,
+  "s_min": 416,
+  "title": "Case-Roman-Dodecahedron",
+  "repo": "coldcasedaily667",
+  "file": "case-roman-dodecahedron.mp4"
+ },
+ {
   "dur": 25,
   "b_avg": 157,
   "b_min": 145,
@@ -68,16 +78,6 @@
   "title": "Case-Saint-Nicholas-Bones",
   "repo": "coldcasedaily667",
   "file": "case-saint-nicholas-bones.mp4"
- },
- {
-  "dur": 28,
-  "b_avg": 150,
-  "b_min": 117,
-  "s_avg": 915,
-  "s_min": 302,
-  "title": "Case-Star-Of-Bethlehem",
-  "repo": "coldcasedaily667",
-  "file": "case-star-of-bethlehem.mp4"
  },
  {
   "dur": 22,
@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 86,
+  "b_avg": 72,
+  "b_min": 52,
+  "s_avg": 964,
+  "s_min": 432,
+  "title": "Riddle 094 Handshake45",
+  "repo": "MotivationFactory",
+  "file": "riddle_094_handshake45.mp4"
+ },
+ {
   "dur": 90,
   "b_avg": 135,
   "b_min": 50,
@@ -230,14 +240,14 @@
   "file": "riddle_087_socks3.mp4"
  },
  {
-  "dur": 101,
-  "b_avg": 56,
-  "b_min": 39,
-  "s_avg": 579,
-  "s_min": 117,
-  "title": "Riddle 086 Cliff Rope",
-  "repo": "MotivationFactory",
-  "file": "riddle_086_cliff_rope.mp4"
+  "dur": 38,
+  "b_avg": 141,
+  "b_min": 127,
+  "s_avg": 262,
+  "s_min": 69,
+  "title": "Paper-Stranded-In-A-Snowstorm",
+  "repo": "FacelessFactory",
+  "file": "paper-stranded-in-a-snowstorm.mp4"
  },
  {
   "dur": 38,
@@ -308,15 +318,5 @@
   "title": "Paper-Choking-Alone",
   "repo": "FacelessFactory",
   "file": "paper-choking-alone.mp4"
- },
- {
-  "dur": 33,
-  "b_avg": 89,
-  "b_min": 68,
-  "s_avg": 133,
-  "s_min": 91,
-  "title": "Paper-Christmas-Tree-Fire",
-  "repo": "FacelessFactory",
-  "file": "paper-christmas-tree-fire.mp4"
  }
 ]
