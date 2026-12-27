@@ -14,6 +14,26 @@
     ],
     "videos": [
       {
+        "title": "Case-Lycurgus-Cup",
+        "file": "case-lycurgus-cup.mp4",
+        "url": "https://github.com/brockai667/coldcasedaily667/releases/download/media/case-lycurgus-cup.mp4",
+        "size_mb": 20.6,
+        "desc": "",
+        "hashtags": [
+          "#truecrime",
+          "#coldcase",
+          "#unsolved",
+          "#mystery",
+          "#crimetok",
+          "#shorts",
+          "#fyp",
+          "#casefiles"
+        ],
+        "created": "2026-12-27",
+        "created_at": "2026-12-27T09:25:26Z",
+        "caption": "The Lycurgus Cup is a Roman glass cup that looks green until light shines through it, then it glows red. Tiny specks of gold and silver do it, but nobody knows if its makers planned it.\nPhotos (Wikimedia Commons): Johnbod, CC BY-SA 3.0; Sailko, CC BY-SA 3.0; Paul Harrison, CC BY-SA 4.0; Chappsnet, CC BY 4.0.\n#unexplained #mystery #history #ancientrome #LycurgusCup\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+      },
+      {
         "title": "Case-Piri-Reis-Map",
         "file": "case-piri-reis-map.mp4",
         "url": "https://github.com/brockai667/coldcasedaily667/releases/download/media/case-piri-reis-map.mp4",
@@ -152,26 +172,6 @@
         "created": "2026-12-18",
         "created_at": "2026-12-18T01:01:36Z",
         "caption": "Only the Gospel of Matthew mentions the Star of Bethlehem. Giotto painted it as Halley's comet, Kepler pointed to a triple meeting of Jupiter and Saturn in 7 BC, and Chinese records note a new light around 5 BC. What it really was is still debated.\n#christmas #mystery #history #space #StarOfBethlehem\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-      },
-      {
-        "title": "Case-Antikythera-Mechanism",
-        "file": "case-antikythera-mechanism.mp4",
-        "url": "https://github.com/brockai667/coldcasedaily667/releases/download/media/case-antikythera-mechanism.mp4",
-        "size_mb": 22.5,
-        "desc": "",
-        "hashtags": [
-          "#truecrime",
-          "#coldcase",
-          "#unsolved",
-          "#mystery",
-          "#crimetok",
-          "#shorts",
-          "#fyp",
-          "#casefiles"
-        ],
-        "created": "2026-12-17",
-        "created_at": "2026-12-17T20:21:17Z",
-        "caption": "A corroded lump from a Greek shipwreck turned out to hold gears that tracked the sun, the moon and eclipses. Who built the Antikythera mechanism is still unknown.\nPhotos (Wikimedia Commons): Logg Tandy, CC BY 4.0; Freeth, T., Higgon, D., Dacanalis, A. et al., CC BY 4.0; Godot13, CC BY-SA 4.0.\n#unexplained #mystery #archaeology #history #AntikytheraMechanism\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
       }
     ]
   },

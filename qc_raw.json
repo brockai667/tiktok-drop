@@ -1,5 +1,15 @@
 [
  {
+  "dur": 25,
+  "b_avg": 157,
+  "b_min": 145,
+  "s_avg": 386,
+  "s_min": 208,
+  "title": "Case-Lycurgus-Cup",
+  "repo": "coldcasedaily667",
+  "file": "case-lycurgus-cup.mp4"
+ },
+ {
   "dur": 26,
   "b_avg": 165,
   "b_min": 155,
@@ -68,16 +78,6 @@
   "title": "Case-Star-Of-Bethlehem",
   "repo": "coldcasedaily667",
   "file": "case-star-of-bethlehem.mp4"
- },
- {
-  "dur": 26,
-  "b_avg": 150,
-  "b_min": 115,
-  "s_avg": 802,
-  "s_min": 204,
-  "title": "Case-Antikythera-Mechanism",
-  "repo": "coldcasedaily667",
-  "file": "case-antikythera-mechanism.mp4"
  },
  {
   "dur": 22,
