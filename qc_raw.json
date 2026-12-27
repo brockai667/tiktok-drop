@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 90,
+  "b_avg": 135,
+  "b_min": 50,
+  "s_avg": 506,
+  "s_min": 225,
+  "title": "Riddle 093 Rope Earth",
+  "repo": "MotivationFactory",
+  "file": "riddle_093_rope_earth.mp4"
+ },
+ {
   "dur": 84,
   "b_avg": 127,
   "b_min": 103,
@@ -228,16 +238,6 @@
   "title": "Riddle 086 Cliff Rope",
   "repo": "MotivationFactory",
   "file": "riddle_086_cliff_rope.mp4"
- },
- {
-  "dur": 82,
-  "b_avg": 126,
-  "b_min": 105,
-  "s_avg": 603,
-  "s_min": 333,
-  "title": "Riddle 085 Bear White",
-  "repo": "MotivationFactory",
-  "file": "riddle_085_bear_white.mp4"
  },
  {
   "dur": 38,
