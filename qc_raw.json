@@ -240,6 +240,16 @@
   "file": "riddle_085_bear_white.mp4"
  },
  {
+  "dur": 38,
+  "b_avg": 123,
+  "b_min": 37,
+  "s_avg": 263,
+  "s_min": 146,
+  "title": "Paper-Your-Heart-Never-Stops",
+  "repo": "FacelessFactory",
+  "file": "paper-your-heart-never-stops.mp4"
+ },
+ {
   "dur": 36,
   "b_avg": 108,
   "b_min": 81,
@@ -308,15 +318,5 @@
   "title": "Paper-Christmas-Tree-Fire",
   "repo": "FacelessFactory",
   "file": "paper-christmas-tree-fire.mp4"
- },
- {
-  "dur": 34,
-  "b_avg": 156,
-  "b_min": 148,
-  "s_avg": 197,
-  "s_min": 134,
-  "title": "Paper-Stung-By-A-Jellyfish",
-  "repo": "FacelessFactory",
-  "file": "paper-stung-by-a-jellyfish.mp4"
  }
 ]
