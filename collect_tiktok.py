@@ -8,7 +8,7 @@ import base64, json, os, subprocess, urllib.request, urllib.error
 OWNER="brockai667"
 NICHES={"coldcasedaily667":"True Crime","UnexplainedDaily":"Unsolved Mysteries","MotivationFactory":"Motivation",
         "FacelessFactory":"Science"}
-PREFIX={"FacelessFactory":"paper-"}   # v media release su aj stare (zmazane) MindBlown videa
+PREFIX={"FacelessFactory":"paper-","UnexplainedDaily":"chat-"}   # v media release su aj stare videa z predoslych formatov
 def tok():
     t=(os.environ.get("GITHUB_TOKEN") or "").strip()   # GitHub Action
     if t: return t
