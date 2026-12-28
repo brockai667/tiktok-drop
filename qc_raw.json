@@ -1,5 +1,15 @@
 [
  {
+  "dur": 29,
+  "b_avg": 75,
+  "b_min": 61,
+  "s_avg": 136,
+  "s_min": 78,
+  "title": "Case-Nebra-Sky-Disc",
+  "repo": "coldcasedaily667",
+  "file": "case-nebra-sky-disc.mp4"
+ },
+ {
   "dur": 24,
   "b_avg": 162,
   "b_min": 157,
@@ -68,16 +78,6 @@
   "title": "Case-Stone-Of-Scone",
   "repo": "coldcasedaily667",
   "file": "case-stone-of-scone.mp4"
- },
- {
-  "dur": 23,
-  "b_avg": 146,
-  "b_min": 113,
-  "s_avg": 469,
-  "s_min": 68,
-  "title": "Case-Saint-Nicholas-Bones",
-  "repo": "coldcasedaily667",
-  "file": "case-saint-nicholas-bones.mp4"
  },
  {
   "dur": 22,
@@ -160,6 +160,16 @@
   "file": "the_silent_stones_of_carnac.mp4"
  },
  {
+  "dur": 28,
+  "b_avg": 36,
+  "b_min": 25,
+  "s_avg": 32,
+  "s_min": 8,
+  "title": "Ring-001-Last-Ring",
+  "repo": "MotivationFactory",
+  "file": "ring-001-last-ring.mp4"
+ },
+ {
   "dur": 86,
   "b_avg": 72,
   "b_min": 52,
@@ -230,14 +240,14 @@
   "file": "riddle_088_lions3.mp4"
  },
  {
-  "dur": 81,
-  "b_avg": 90,
-  "b_min": 36,
-  "s_avg": 458,
-  "s_min": 189,
-  "title": "Riddle 087 Socks3",
-  "repo": "MotivationFactory",
-  "file": "riddle_087_socks3.mp4"
+  "dur": 32,
+  "b_avg": 124,
+  "b_min": 94,
+  "s_avg": 121,
+  "s_min": 85,
+  "title": "Paper-You-Just-Fell-Asleep",
+  "repo": "FacelessFactory",
+  "file": "paper-you-just-fell-asleep.mp4"
  },
  {
   "dur": 38,
@@ -308,15 +318,5 @@
   "title": "Paper-Smoke-At-Night",
   "repo": "FacelessFactory",
   "file": "paper-smoke-at-night.mp4"
- },
- {
-  "dur": 31,
-  "b_avg": 111,
-  "b_min": 69,
-  "s_avg": 246,
-  "s_min": 123,
-  "title": "Paper-Choking-Alone",
-  "repo": "FacelessFactory",
-  "file": "paper-choking-alone.mp4"
  }
 ]
