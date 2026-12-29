@@ -1,5 +1,15 @@
 [
  {
+  "dur": 30,
+  "b_avg": 91,
+  "b_min": 45,
+  "s_avg": 135,
+  "s_min": 61,
+  "title": "Case-003-Sator-Square",
+  "repo": "coldcasedaily667",
+  "file": "case-003-sator-square.mp4"
+ },
+ {
   "dur": 29,
   "b_avg": 75,
   "b_min": 61,
@@ -70,14 +80,14 @@
   "file": "case-copper-scroll.mp4"
  },
  {
-  "dur": 25,
-  "b_avg": 159,
-  "b_min": 124,
-  "s_avg": 699,
-  "s_min": 223,
-  "title": "Case-Stone-Of-Scone",
-  "repo": "coldcasedaily667",
-  "file": "case-stone-of-scone.mp4"
+  "dur": 30,
+  "b_avg": 224,
+  "b_min": 218,
+  "s_avg": 154,
+  "s_min": 74,
+  "title": "Ring-002-Two-Balls",
+  "repo": "MotivationFactory",
+  "file": "ring-002-two-balls.mp4"
  },
  {
   "dur": 28,
@@ -150,14 +160,14 @@
   "file": "riddle_089_apple_basket.mp4"
  },
  {
-  "dur": 84,
-  "b_avg": 147,
-  "b_min": 92,
-  "s_avg": 702,
-  "s_min": 439,
-  "title": "Riddle 088 Lions3",
-  "repo": "MotivationFactory",
-  "file": "riddle_088_lions3.mp4"
+  "dur": 35,
+  "b_avg": 121,
+  "b_min": 58,
+  "s_avg": 136,
+  "s_min": 91,
+  "title": "Paper-Everything-Goes-Black",
+  "repo": "FacelessFactory",
+  "file": "paper-everything-goes-black.mp4"
  },
  {
   "dur": 32,
@@ -228,15 +238,5 @@
   "title": "Paper-Lost-In-The-Woods",
   "repo": "FacelessFactory",
   "file": "paper-lost-in-the-woods.mp4"
- },
- {
-  "dur": 34,
-  "b_avg": 82,
-  "b_min": 55,
-  "s_avg": 348,
-  "s_min": 85,
-  "title": "Paper-Smoke-At-Night",
-  "repo": "FacelessFactory",
-  "file": "paper-smoke-at-night.mp4"
  }
 ]
