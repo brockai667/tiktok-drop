@@ -80,6 +80,16 @@
   "file": "case-copper-scroll.mp4"
  },
  {
+  "dur": 45,
+  "b_avg": 7,
+  "b_min": 3,
+  "s_avg": 391,
+  "s_min": 59,
+  "title": "Chat-002-Wrong-House",
+  "repo": "UnexplainedDaily",
+  "file": "chat-002-wrong-house.mp4"
+ },
+ {
   "dur": 30,
   "b_avg": 224,
   "b_min": 218,

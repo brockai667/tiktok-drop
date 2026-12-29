@@ -188,7 +188,28 @@
       "#fyp",
       "#scary"
     ],
-    "videos": []
+    "videos": [
+      {
+        "title": "Chat-002-Wrong-House",
+        "file": "chat-002-wrong-house.mp4",
+        "url": "https://github.com/brockai667/UnexplainedDaily/releases/download/media/chat-002-wrong-house.mp4",
+        "size_mb": 5.8,
+        "desc": "",
+        "hashtags": [
+          "#unexplained",
+          "#mystery",
+          "#creepy",
+          "#strange",
+          "#didyouknow",
+          "#shorts",
+          "#fyp",
+          "#scary"
+        ],
+        "created": "2026-12-29",
+        "created_at": "2026-12-29T13:59:51Z",
+        "caption": "he had it for two years\n\n#funny #storytime #fail #construction"
+      }
+    ]
   },
   "MotivationFactory": {
     "label": "Motivation",
