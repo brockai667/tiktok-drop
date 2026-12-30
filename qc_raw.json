@@ -1,5 +1,15 @@
 [
  {
+  "dur": 28,
+  "b_avg": 103,
+  "b_min": 63,
+  "s_avg": 225,
+  "s_min": 85,
+  "title": "Case-004-Stone-Spheres",
+  "repo": "coldcasedaily667",
+  "file": "case-004-stone-spheres.mp4"
+ },
+ {
   "dur": 30,
   "b_avg": 91,
   "b_min": 45,
@@ -70,16 +80,6 @@
   "file": "case-dorabella-cipher.mp4"
  },
  {
-  "dur": 21,
-  "b_avg": 158,
-  "b_min": 134,
-  "s_avg": 486,
-  "s_min": 283,
-  "title": "Case-Copper-Scroll",
-  "repo": "coldcasedaily667",
-  "file": "case-copper-scroll.mp4"
- },
- {
   "dur": 45,
   "b_avg": 7,
   "b_min": 3,
@@ -88,6 +88,16 @@
   "title": "Chat-002-Wrong-House",
   "repo": "UnexplainedDaily",
   "file": "chat-002-wrong-house.mp4"
+ },
+ {
+  "dur": 28,
+  "b_avg": 51,
+  "b_min": 48,
+  "s_avg": 318,
+  "s_min": 138,
+  "title": "Ring-003-String-Art",
+  "repo": "MotivationFactory",
+  "file": "ring-003-string-art.mp4"
  },
  {
   "dur": 30,
@@ -160,14 +170,14 @@
   "file": "riddle_090_glasses6.mp4"
  },
  {
-  "dur": 86,
-  "b_avg": 95,
-  "b_min": 91,
-  "s_avg": 768,
-  "s_min": 217,
-  "title": "Riddle 089 Apple Basket",
-  "repo": "MotivationFactory",
-  "file": "riddle_089_apple_basket.mp4"
+  "dur": 33,
+  "b_avg": 154,
+  "b_min": 136,
+  "s_avg": 276,
+  "s_min": 211,
+  "title": "Paper-003-You-Grabbed-A-Hot-Pan",
+  "repo": "FacelessFactory",
+  "file": "paper-003-you-grabbed-a-hot-pan.mp4"
  },
  {
   "dur": 35,
@@ -238,15 +248,5 @@
   "title": "Paper-Someone-Just-Collapsed",
   "repo": "FacelessFactory",
   "file": "paper-someone-just-collapsed.mp4"
- },
- {
-  "dur": 37,
-  "b_avg": 104,
-  "b_min": 68,
-  "s_avg": 180,
-  "s_min": 108,
-  "title": "Paper-Lost-In-The-Woods",
-  "repo": "FacelessFactory",
-  "file": "paper-lost-in-the-woods.mp4"
  }
 ]
