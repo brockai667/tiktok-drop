@@ -81,6 +81,16 @@
  },
  {
   "dur": 45,
+  "b_avg": 8,
+  "b_min": 4,
+  "s_avg": 329,
+  "s_min": 121,
+  "title": "Chat-009-Bear-Little-Spoon",
+  "repo": "UnexplainedDaily",
+  "file": "chat-009-bear-little-spoon.mp4"
+ },
+ {
+  "dur": 45,
   "b_avg": 7,
   "b_min": 3,
   "s_avg": 391,
