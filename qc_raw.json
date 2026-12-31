@@ -1,5 +1,15 @@
 [
  {
+  "dur": 25,
+  "b_avg": 80,
+  "b_min": 73,
+  "s_avg": 179,
+  "s_min": 112,
+  "title": "Case-005-Baghdad-Jar",
+  "repo": "coldcasedaily667",
+  "file": "case-005-baghdad-jar.mp4"
+ },
+ {
   "dur": 28,
   "b_avg": 103,
   "b_min": 63,
@@ -70,14 +80,14 @@
   "file": "case-shugborough-inscription.mp4"
  },
  {
-  "dur": 21,
-  "b_avg": 168,
-  "b_min": 155,
-  "s_avg": 411,
-  "s_min": 243,
-  "title": "Case-Dorabella-Cipher",
-  "repo": "coldcasedaily667",
-  "file": "case-dorabella-cipher.mp4"
+  "dur": 42,
+  "b_avg": 7,
+  "b_min": 4,
+  "s_avg": 405,
+  "s_min": 152,
+  "title": "Chat-003-Man-In-Attic",
+  "repo": "UnexplainedDaily",
+  "file": "chat-003-man-in-attic.mp4"
  },
  {
   "dur": 45,
@@ -98,6 +108,16 @@
   "title": "Chat-002-Wrong-House",
   "repo": "UnexplainedDaily",
   "file": "chat-002-wrong-house.mp4"
+ },
+ {
+  "dur": 29,
+  "b_avg": 36,
+  "b_min": 19,
+  "s_avg": 83,
+  "s_min": 7,
+  "title": "Ring-004-Auld-Lang-Syne",
+  "repo": "MotivationFactory",
+  "file": "ring-004-auld-lang-syne.mp4"
  },
  {
   "dur": 28,
@@ -170,14 +190,14 @@
   "file": "riddle_091_trees10.mp4"
  },
  {
-  "dur": 82,
-  "b_avg": 120,
-  "b_min": 114,
-  "s_avg": 517,
-  "s_min": 294,
-  "title": "Riddle 090 Glasses6",
-  "repo": "MotivationFactory",
-  "file": "riddle_090_glasses6.mp4"
+  "dur": 34,
+  "b_avg": 146,
+  "b_min": 122,
+  "s_avg": 251,
+  "s_min": 166,
+  "title": "Paper-004-You-Wake-Up-And-Cant-Move",
+  "repo": "FacelessFactory",
+  "file": "paper-004-you-wake-up-and-cant-move.mp4"
  },
  {
   "dur": 33,
@@ -248,15 +268,5 @@
   "title": "Paper-One-Breath-Down",
   "repo": "FacelessFactory",
   "file": "paper-one-breath-down.mp4"
- },
- {
-  "dur": 38,
-  "b_avg": 154,
-  "b_min": 130,
-  "s_avg": 251,
-  "s_min": 182,
-  "title": "Paper-Someone-Just-Collapsed",
-  "repo": "FacelessFactory",
-  "file": "paper-someone-just-collapsed.mp4"
  }
 ]
