@@ -1,5 +1,15 @@
 [
  {
+  "dur": 27,
+  "b_avg": 91,
+  "b_min": 56,
+  "s_avg": 215,
+  "s_min": 77,
+  "title": "Case-006-Space-Iron-Dagger",
+  "repo": "coldcasedaily667",
+  "file": "case-006-space-iron-dagger.mp4"
+ },
+ {
   "dur": 25,
   "b_avg": 80,
   "b_min": 73,
@@ -70,16 +80,6 @@
   "file": "case-piri-reis-map.mp4"
  },
  {
-  "dur": 23,
-  "b_avg": 143,
-  "b_min": 100,
-  "s_avg": 660,
-  "s_min": 137,
-  "title": "Case-Shugborough-Inscription",
-  "repo": "coldcasedaily667",
-  "file": "case-shugborough-inscription.mp4"
- },
- {
   "dur": 42,
   "b_avg": 7,
   "b_min": 4,
@@ -108,6 +108,16 @@
   "title": "Chat-002-Wrong-House",
   "repo": "UnexplainedDaily",
   "file": "chat-002-wrong-house.mp4"
+ },
+ {
+  "dur": 25,
+  "b_avg": 62,
+  "b_min": 42,
+  "s_avg": 46,
+  "s_min": 8,
+  "title": "Ring-005-Twinkle-Shapes",
+  "repo": "MotivationFactory",
+  "file": "ring-005-twinkle-shapes.mp4"
  },
  {
   "dur": 29,
@@ -180,14 +190,14 @@
   "file": "riddle_092_elephant.mp4"
  },
  {
-  "dur": 83,
-  "b_avg": 139,
-  "b_min": 136,
-  "s_avg": 2434,
-  "s_min": 2021,
-  "title": "Riddle 091 Trees10",
-  "repo": "MotivationFactory",
-  "file": "riddle_091_trees10.mp4"
+  "dur": 36,
+  "b_avg": 163,
+  "b_min": 125,
+  "s_avg": 232,
+  "s_min": 105,
+  "title": "Paper-005-Your-Leg-Is-Falling-Asleep",
+  "repo": "FacelessFactory",
+  "file": "paper-005-your-leg-is-falling-asleep.mp4"
  },
  {
   "dur": 34,
@@ -258,15 +268,5 @@
   "title": "Paper-Flood-On-The-Road",
   "repo": "FacelessFactory",
   "file": "paper-flood-on-the-road.mp4"
- },
- {
-  "dur": 39,
-  "b_avg": 123,
-  "b_min": 66,
-  "s_avg": 391,
-  "s_min": 112,
-  "title": "Paper-One-Breath-Down",
-  "repo": "FacelessFactory",
-  "file": "paper-one-breath-down.mp4"
  }
 ]
