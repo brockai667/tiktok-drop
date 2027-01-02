@@ -1,5 +1,15 @@
 [
  {
+  "dur": 31,
+  "b_avg": 134,
+  "b_min": 85,
+  "s_avg": 84,
+  "s_min": 45,
+  "title": "Case-007-Viking-Sunstone",
+  "repo": "coldcasedaily667",
+  "file": "case-007-viking-sunstone.mp4"
+ },
+ {
   "dur": 27,
   "b_avg": 91,
   "b_min": 56,
@@ -70,16 +80,6 @@
   "file": "case-lycurgus-cup.mp4"
  },
  {
-  "dur": 26,
-  "b_avg": 165,
-  "b_min": 155,
-  "s_avg": 738,
-  "s_min": 414,
-  "title": "Case-Piri-Reis-Map",
-  "repo": "coldcasedaily667",
-  "file": "case-piri-reis-map.mp4"
- },
- {
   "dur": 41,
   "b_avg": 9,
   "b_min": 4,
@@ -118,6 +118,16 @@
   "title": "Chat-002-Wrong-House",
   "repo": "UnexplainedDaily",
   "file": "chat-002-wrong-house.mp4"
+ },
+ {
+  "dur": 25,
+  "b_avg": 224,
+  "b_min": 217,
+  "s_avg": 169,
+  "s_min": 28,
+  "title": "Ring-006-Can-Can-Split",
+  "repo": "MotivationFactory",
+  "file": "ring-006-can-can-split.mp4"
  },
  {
   "dur": 25,
@@ -190,14 +200,14 @@
   "file": "riddle_093_rope_earth.mp4"
  },
  {
-  "dur": 84,
-  "b_avg": 127,
-  "b_min": 103,
-  "s_avg": 567,
-  "s_min": 249,
-  "title": "Riddle 092 Elephant",
-  "repo": "MotivationFactory",
-  "file": "riddle_092_elephant.mp4"
+  "dur": 37,
+  "b_avg": 148,
+  "b_min": 120,
+  "s_avg": 255,
+  "s_min": 157,
+  "title": "Paper-006-Black-Ice",
+  "repo": "FacelessFactory",
+  "file": "paper-006-black-ice.mp4"
  },
  {
   "dur": 36,
@@ -268,15 +278,5 @@
   "title": "Paper-Your-Heart-Never-Stops",
   "repo": "FacelessFactory",
   "file": "paper-your-heart-never-stops.mp4"
- },
- {
-  "dur": 36,
-  "b_avg": 108,
-  "b_min": 81,
-  "s_avg": 228,
-  "s_min": 98,
-  "title": "Paper-Flood-On-The-Road",
-  "repo": "FacelessFactory",
-  "file": "paper-flood-on-the-road.mp4"
  }
 ]
